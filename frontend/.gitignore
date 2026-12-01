@@ -1,0 +1,4 @@
+/node_modules/
+/dist/
+.env*
+!.env.example/figma-capture.html

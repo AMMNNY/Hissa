@@ -1,0 +1,21 @@
+.map-frame { display: grid; gap: 5px; min-width: 0; }
+.map-viewport { border: 1px solid var(--neutral-border); border-radius: 12px; overflow: hidden; isolation: isolate; }
+.hissa-map { height: clamp(235px, 40vw, 340px); background: #e6f0e9; font-family: inherit; }
+.hissa-map--market { height: clamp(335px, 55vw, 540px); }
+.hissa-map--picker { cursor: crosshair; }
+.hissa-map .leaflet-control-attribution { font-size: 11px; }
+.hissa-map-pin span { position: absolute; inset: 2px 1px auto; width: 24px; height: 24px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); border: 2px solid #fff; background: var(--brand-primary); box-shadow: 0 2px 6px #13372866; }
+.hissa-map-pin span::after { content: ''; position: absolute; inset: 5px; border-radius: 50%; background: white; }
+.hissa-map-pin:focus-visible { outline-offset: 3px; }
+.map-report { justify-self: end; text-decoration: underline; text-underline-offset: 2px; }
+.map-search { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 8px; }
+.map-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.map-search-results { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.map-search-results button { width: 100%; text-align: start; padding: 8px 10px; border-radius: 8px; background: var(--brand-light); min-height: 40px; }
+.map-popup { display: grid; gap: 5px; max-width: 195px; }
+.map-popup p { margin: 0; }
+.map-popup a { color: var(--brand-primary); font-weight: 600; text-decoration: underline; }
+.market-view { display: flex; flex-wrap: wrap; gap: 6px; }
+.market-results-with-view { flex-wrap: wrap; gap: 10px; }
+.market-map-panel { padding: clamp(12px, 2vw, 20px); display: grid; gap: 10px; min-width: 0; }
+.market-map-loading { height: clamp(335px, 55vw, 540px); }

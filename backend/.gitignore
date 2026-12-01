@@ -1,0 +1,11 @@
+/vendor/
+/node_modules/
+/public/build/
+/public/hot
+/public/storage
+/bootstrap/cache/*.php
+/storage/**/*.pdf
+.env*
+!.env.example
+.phpunit.result.cache
+.phpunit.cache/

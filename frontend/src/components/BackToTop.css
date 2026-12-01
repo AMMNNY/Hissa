@@ -1,0 +1,44 @@
+.back-to-top-dock {
+  position: sticky;
+  bottom: 0;
+  height: 0;
+  flex: none;
+  z-index: 14;
+  pointer-events: none;
+}
+
+.back-to-top {
+  position: absolute;
+  inset-block-end: max(14px, env(safe-area-inset-bottom));
+  inset-inline-start: max(14px, env(safe-area-inset-left), env(safe-area-inset-right));
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: var(--brand-primary);
+  color: #fff;
+  box-shadow: 0 4px 14px #18392b26;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(5px);
+  transition: opacity .18s ease, transform .18s ease, background-color .18s ease, visibility 0s .18s;
+}
+
+.back-to-top[data-visible="true"] {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  pointer-events: auto;
+  transition-delay: 0s;
+}
+
+.back-to-top:focus-visible { outline-offset: 3px; }
+@media (hover: hover) { .back-to-top:hover { background: var(--brand-dark); transform: translateY(-2px); } }
+@media (orientation: landscape) and (max-height: 360px) {
+  .back-to-top { inset-block-end: max(6px, env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) { .back-to-top, .back-to-top:hover { transition: none; transform: none; } }
